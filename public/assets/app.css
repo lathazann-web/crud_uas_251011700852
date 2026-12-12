@@ -1,0 +1,11 @@
+:root{--hijau:#14463a;--kuning:#e0a030}
+body{background:#f4f6f3}
+.foto{aspect-ratio:4/3;object-fit:cover}
+.bg-hijau{background:var(--hijau);color:#fff}
+.btn-utama{background:var(--kuning);border-color:var(--kuning);color:#1d1d1d;font-weight:600}
+.btn-utama:hover{background:#c98a1c;color:#1d1d1d}
+.sisi{width:230px;min-height:100vh}
+.sisi a{color:#d8e6e0;display:block;padding:.6rem .8rem;border-radius:.4rem;text-decoration:none}
+.sisi a.aktif,.sisi a:hover{background:#ffffff1f;color:#fff}
+.angka{border:0;border-left:5px solid var(--kuning)}
+@media(max-width:768px){.sisi{width:100%;min-height:0}}
