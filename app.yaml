@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+name: crud-uas-251011700852
+package: .
+debug: true
+owner: lathazann-web
+app_id: da_KGzIxtmUkYBg

@@ -5,7 +5,7 @@ UAS Rekayasa Web. NIM 251011700852. Laravel 12, Bootstrap 5, MySQL.
 1. Buat database `db_uas_251011700852`.
 2. `composer install` (jika belum ada folder vendor)
 3. Salin `.env.example` ke `.env`, lalu `php artisan key:generate` (jika `.env` belum ada)
-4. `php artisan migrate --seed` lalu `php artisan serve`
+4. `APP_URL --seed` lalu `php artisan serve`
 5. Login: admin / admin123
 
 XAMPP: aktifkan `extension=gd` di php.ini untuk gambar PNG di PDF.
