@@ -4,3 +4,16 @@ package: .
 debug: true
 owner: lathazann-web
 app_id: da_KGzIxtmUkYBg
+env:
+  APP_NAME: "Seduh Rasa"
+  APP_ENV: "production"
+  APP_DEBUG: "false"
+  APP_URL: "https://crud-uas-251011700852.wasmer.app"
+  APP_LOCALE: "id"
+  DB_CONNECTION: "mysql"
+  SESSION_DRIVER: "cookie"
+  CACHE_STORE: "file"
+  LOG_CHANNEL: "stderr"
+capabilities:
+  database:
+    engine: mysql
